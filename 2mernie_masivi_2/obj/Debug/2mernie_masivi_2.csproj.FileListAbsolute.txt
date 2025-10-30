@@ -1,0 +1,7 @@
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\2mernie_masivi_2\2mernie_masivi_2\obj\Debug\2mernie_masivi_2.csproj.AssemblyReference.cache
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\2mernie_masivi_2\2mernie_masivi_2\obj\Debug\2mernie_masivi_2.csproj.CoreCompileInputs.cache
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\2mernie_masivi_2\2mernie_masivi_2\bin\Debug\2mernie_masivi_2.exe.config
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\2mernie_masivi_2\2mernie_masivi_2\bin\Debug\2mernie_masivi_2.exe
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\2mernie_masivi_2\2mernie_masivi_2\bin\Debug\2mernie_masivi_2.pdb
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\2mernie_masivi_2\2mernie_masivi_2\obj\Debug\2mernie_masivi_2.exe
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\2mernie_masivi_2\2mernie_masivi_2\obj\Debug\2mernie_masivi_2.pdb
